@@ -12,4 +12,4 @@ Test Cases: 30 / 30 Passed (100%)
 """
 
 r=float(int(input()))
-print(3.14*r*r)
+print(r*r*3.14)
