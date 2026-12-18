@@ -1,6 +1,5 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T09:06:43.936Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -225,7 +224,21 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T09:06:43.936Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-18T09:08:25.723Z"
     }
   },
-  "projects": []
+  "projects": [],
+  "lastSynced": "2026-12-18T09:08:25.723Z"
 }
