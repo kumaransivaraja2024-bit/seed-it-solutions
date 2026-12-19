@@ -282,8 +282,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.28-maximum-of-three-numbers-using-ternary",
       "lastSolvedAt": "2026-12-19T12:58:37.523Z"
+    },
+    "Q0.35": {
+      "questionId": "Q0.35",
+      "title": "Check Divisibility by 3",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
+      "lastSolvedAt": "2026-12-19T12:58:43.126Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-19T12:58:37.523Z"
+  "lastSynced": "2026-12-19T12:58:43.126Z"
 }
